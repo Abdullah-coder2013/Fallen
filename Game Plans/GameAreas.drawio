@@ -1,0 +1,76 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5">
+  <diagram name="Page-1" id="zTW-i4DFOfvILbEY8vhH">
+    <mxGraphModel dx="2037" dy="2370" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-6" value="THE GATES" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="1070" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-7" value="WESTERN FRONT" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="160" y="920" width="400" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-8" value="THE FARFETCHED" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="10" y="800" width="150" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-9" value="KNOTTED WEBS" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="160" y="800" width="360" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-10" value="GEMSTONE MINES" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="920" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-11" value="EDGE&#39;S LINE" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="1000" width="150" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-13" value="MOSSY SWAMPLANDS" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="800" width="280" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-14" value="HIGHER EDGE" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="720" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-15" value="PEASANT&#39;S BARGAIN" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="10" y="690" width="350" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-16" value="HIGHER GATES" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="640" width="460" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-18" value="KINGS&#39; ARENA" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="10" y="350" width="350" height="340" as="geometry" />
+        </mxCell>
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-19" value="WILTED PASTURES" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="480" width="450" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-20" value="CASTLE WALLS" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="420" width="450" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-21" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="10" y="290" width="350" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-22" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="290" width="40" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-23" value="COURTYARDS" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="240" width="410" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-24" value="THE GOLDEN GATES" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="140" width="410" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-25" value="VOIDED BROTHERS" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="10" y="150" width="390" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-29" value="THE PALACE" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="10" y="-300" width="800" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-30" value="&lt;u&gt;KING&#39;S THRONE&lt;/u&gt;" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="-380" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-31" value="&lt;i&gt;&lt;u&gt;ROYAL HALLLWAYS&lt;/u&gt;&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="10" width="410" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="JsE9y8ev97mKi-5HP9fw-32" value="&lt;u&gt;THE PARLIAMENT&lt;/u&gt;" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="10" y="-30" width="390" height="170" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

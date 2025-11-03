@@ -1,0 +1,548 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.7 Chrome/138.0.7204.251 Electron/37.7.1 Safari/537.36" version="28.2.7">
+  <diagram name="Page-1" id="refp8ihpR-Q15eUdcpnm">
+    <mxGraphModel dx="920" dy="142" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-1" value="Start" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="630" y="210" width="120" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-2" value="Tutorial on Movement + Attack basics" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="414" y="190" width="216" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-3" value="Parkour Challenge&lt;div&gt;based on what you learned.&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="280" y="100" width="140" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-4" value="Enemies + Parkour" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="150" y="100" width="130" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-5" value="Out of the way very hard parkour with pogo mechanics." style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="280" y="320" width="140" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-7" value="BOSS" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-40" y="100" width="190" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-8" value="Find gate + Platforming" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-90" y="230" width="240" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-9" value="Gate" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-190" y="230" width="100" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="7Zz0IsqLsQLxBQmAUS1k-10" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-130" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-10" value="Key" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" parent="1" vertex="1">
+          <mxGeometry x="-90" y="140" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-11" value="Locked gate for metro station later on." style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="300" y="430" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-13" value="" style="triangle;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="140" y="150" width="30" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-14" value="" style="triangle;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-210" y="260" width="60" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-15" value="" style="triangle;whiteSpace=wrap;html=1;rotation=-90;" parent="1" vertex="1">
+          <mxGeometry x="335" y="400" width="30" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-17" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="550" y="620" as="sourcePoint" />
+            <mxPoint x="350" y="425" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-18" value="Lock. You can open it later when you unlock at least 5 metro stations." style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="550" y="610" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-20" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="70" y="50" as="sourcePoint" />
+            <mxPoint x="150" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-21" value="Lock. You need to flip the lever in the rooms below." style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-40" y="30" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-22" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="7Zz0IsqLsQLxBQmAUS1k-9" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-210" y="440" as="sourcePoint" />
+            <mxPoint x="360" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-23" value="Lock. Need key from after boss battle." style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-270" y="440" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-24" value="Arena Fight" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="10" y="370" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-25" value="Key" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" parent="1" vertex="1">
+          <mxGeometry x="60" y="440" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-26" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" target="7Zz0IsqLsQLxBQmAUS1k-25" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="20" y="540" as="sourcePoint" />
+            <mxPoint x="170" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-27" value="Key for unlocking boss chamber" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-40" y="540" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-32" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="360" y="1080" width="140" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-54" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="710" y="1060" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-55" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="710" y="1020" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-56" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="740" y="1030" width="80" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-57" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="800" y="1040" width="20" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-58" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="810" y="990" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-59" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="730" y="990" width="80" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-60" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="710" y="995" width="20" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-61" value="Start" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=3;" parent="1" vertex="1">
+          <mxGeometry x="790" y="1065" width="30" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-62" value="" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="820" y="1060" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-63" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="750" y="1060" width="30" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-98" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="670" y="1050" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-64" value="Light Platforming" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=4;" parent="1" vertex="1">
+          <mxGeometry x="753.75" y="1057.5" width="22.5" height="22.5" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-66" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="710" y="1040" width="30" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-67" value="&lt;font&gt;Platforming in a giant scene with dead bodies?&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=3;" parent="1" vertex="1">
+          <mxGeometry x="710" y="1040" width="30" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-68" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="740" y="1025" width="30" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-70" value="&lt;font style=&quot;font-size: 6px;&quot;&gt;Enemy&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="727.5" y="1017.5" width="55" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-72" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="776.25" y="1026.25" width="23.75" height="17.5" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-73" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;Enemy&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="758.13" y="1020" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-74" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="795" y="1037.5" width="30" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-75" value="&lt;font style=&quot;font-size: 2px;&quot;&gt;Secret &lt;font style=&quot;&quot;&gt;Wall with Heart Fragment&lt;/font&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="790" y="1030" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-76" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="750" y="985" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-77" value="&lt;font style=&quot;font-size: 5px;&quot;&gt;Lots of Enemies&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="740" y="985" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-78" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.39;entryY=0.793;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="7Zz0IsqLsQLxBQmAUS1k-60" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="730" y="960" as="sourcePoint" />
+            <mxPoint x="690" y="1000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-79" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;Checkpoint&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="716.25" y="940" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-82" value="" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="590" y="990" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-83" value="" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="690" y="990" width="15" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-84" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.374;entryY=0.703;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="7Zz0IsqLsQLxBQmAUS1k-83" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="730" y="930" as="sourcePoint" />
+            <mxPoint x="690" y="970" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-86" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="7Zz0IsqLsQLxBQmAUS1k-85" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="770" y="925.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-85" value="&lt;font style=&quot;font-size: 6px;&quot;&gt;NPC&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="725" y="920" width="30" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-87" value="&lt;font style=&quot;font-size: 4px;&quot;&gt;Tells the player how pogoing is the whole game&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="778.13" y="910" width="53.75" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-88" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="595" y="985" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-89" value="&lt;font style=&quot;font-size: 6px;&quot;&gt;Easy pogo challenge with bouncy things.&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="605" y="985" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-90" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="500" y="995" width="90" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-91" value="" style="rounded=0;whiteSpace=wrap;html=1;rotation=90;" parent="1" vertex="1">
+          <mxGeometry x="522.5" y="1022.5" width="45" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-92" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="510" y="1050" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-93" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;Ambush with 3 waves of enemies&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="515" y="1045" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-94" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="580" y="1060" width="45" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-95" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="625" y="1050" width="35" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-96" value="&lt;font style=&quot;font-size: 6px;&quot;&gt;Skill: Pogo Master&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="622.5" y="1050" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-97" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="660" y="1060" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-99" value="" style="endArrow=classic;html=1;rounded=0;entryX=-0.189;entryY=0.628;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="7Zz0IsqLsQLxBQmAUS1k-97" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="690" y="1110" as="sourcePoint" />
+            <mxPoint x="620" y="1050" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-100" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;Breakable Wall&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="675" y="1100" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-101" value="" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" parent="1" vertex="1">
+          <mxGeometry x="670" y="1055" width="40" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-102" value="&lt;font style=&quot;font-size: 2px;&quot;&gt;Secret Overpowered Boss&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="660" y="1045" width="63.76" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-104" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="400" y="980" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-105" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="360" y="995" width="40" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-106" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="360" y="995" width="10" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-107" value="" style="rounded=0;whiteSpace=wrap;html=1;gradientColor=none;strokeColor=default;dashed=1;dashPattern=8 4 1 4;" parent="1" vertex="1">
+          <mxGeometry x="370" y="940" width="10" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-108" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="380" y="940" width="30" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-109" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="410" y="930" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-110" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="480" y="940" width="20" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-111" value="" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;" parent="1" vertex="1">
+          <mxGeometry x="490" y="890" width="10" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-112" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="370" y="890" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-113" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="360" y="895" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-114" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="360" y="995" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-115" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="370" y="1030" width="110" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-116" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="480" y="1030" width="10" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-118" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="374" y="1110" width="120" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-119" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="374" y="1159" width="120" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-120" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" target="7Zz0IsqLsQLxBQmAUS1k-104" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="500" y="1010" as="sourcePoint" />
+            <mxPoint x="550" y="960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-122" value="&lt;font style=&quot;font-size: 5px;&quot;&gt;Pogo parkour challenge with enemies&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="420" y="980" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-128" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.323;entryY=0.604;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="7Zz0IsqLsQLxBQmAUS1k-111" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="590" y="880" as="sourcePoint" />
+            <mxPoint x="440" y="930" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-129" value="Elevator" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;" parent="1" vertex="1">
+          <mxGeometry x="580" y="860" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-130" value="&lt;font style=&quot;font-size: 5px;&quot;&gt;Pogo parkour challenge with enemies&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="415" y="930" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-131" value="&lt;font style=&quot;font-size: 5px;&quot;&gt;Pogo parkour challenge with enemies&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="385" y="880" width="105" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-132" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="7Zz0IsqLsQLxBQmAUS1k-114" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="540" y="1110" as="sourcePoint" />
+            <mxPoint x="580" y="1020" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-134" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;Breakable Wall&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="535" y="1100" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-135" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.579;entryY=0.945;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="7Zz0IsqLsQLxBQmAUS1k-118" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="590" y="1210" as="sourcePoint" />
+            <mxPoint x="470" y="1110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-136" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;Very hard parkour challenge with spikes as pogo objects. With the Cloak Of Agility it is easier.&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="590" y="1190" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-137" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="421.25" y="1190" width="17.5" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-41" value="" style="triangle;whiteSpace=wrap;html=1;rotation=-90;" parent="1" vertex="1">
+          <mxGeometry x="415" y="1160" width="30" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-138" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="421.25" y="1250" width="58.75" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-139" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="480" y="1250" width="10" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-140" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="470" y="1310" width="75" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-141" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="472.5" y="1305" width="70" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-142" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;Cartpaths Station&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="477.5" y="1310" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-143" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="360" y="1250" as="sourcePoint" />
+            <mxPoint x="407.5" y="1200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-144" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;Locked Gate that can only be opened from inside&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="294" y="1240" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-146" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="270" y="880" width="90" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-147" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="250" y="895" width="20" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-148" value="" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;" parent="1" vertex="1">
+          <mxGeometry x="240" y="880" width="10" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-149" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="250" y="980" width="20" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-150" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="220" y="927.5" width="20" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-151" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="270" y="970" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-152" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="340" y="980" width="20" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-153" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="350" y="980" width="10" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-154" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="330" y="1030" width="20" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-155" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="250" y="1017.5" width="80" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-156" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="230" y="1030" width="20" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-157" value="Parkour challenge" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=8;" parent="1" vertex="1">
+          <mxGeometry x="285" y="885" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-158" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;Enemies&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="275" y="970" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-159" value="&lt;font style=&quot;font-size: 5px;&quot;&gt;Pogo parkour challenge with enemies&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="260" y="1020" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-160" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="180" y="927.5" width="45" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-39" value="" style="triangle;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="220" y="920" width="20" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-161" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="60" y="885" width="120" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-162" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="40" y="930" width="20" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-163" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-20" y="916.25" width="60" height="37.5" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-164" value="Locked Boss Fight:&lt;div&gt;The Gatekeeper&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="65" y="893.75" width="110" height="52.5" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-165" value="Key as Item" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=8;" parent="1" vertex="1">
+          <mxGeometry x="-20" y="920" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-166" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="5" y="953.75" width="10" height="76.25" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-167" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-10" y="1017.5" width="40" height="62.5" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-168" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-130" y="1040" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-40" value="" style="triangle;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-130" y="1020" width="60" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-169" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" target="7Zz0IsqLsQLxBQmAUS1k-40" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-70" y="1140" as="sourcePoint" />
+            <mxPoint x="10" y="1050" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-170" value="The Entrance to the kingdom." style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=8;" parent="1" vertex="1">
+          <mxGeometry x="-90" y="1130" width="90" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-171" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.322;entryY=0.111;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="7Zz0IsqLsQLxBQmAUS1k-39" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="190" y="840" as="sourcePoint" />
+            <mxPoint x="250" y="900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-172" value="Gate to the boss fight. Need key from below." style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=6;" parent="1" vertex="1">
+          <mxGeometry x="130" y="800" width="90" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-173" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="350" y="940" width="20" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-174" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="315" y="932.5" width="35" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-175" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" target="7Zz0IsqLsQLxBQmAUS1k-174" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="530" y="980" as="sourcePoint" />
+            <mxPoint x="430" y="980" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-176" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;Checkpoint&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="520" y="960" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-177" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="190" y="1010" width="40" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-178" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="30" y="1060" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-179" value="&lt;font&gt;Drop down platforming&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=6;" parent="1" vertex="1">
+          <mxGeometry x="190" y="1057.5" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-181" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="205" y="1130" width="10" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-182" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="130" y="1150" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-183" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="150" y="1200" width="10" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-184" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="130" y="1230" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-185" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="105" y="1080" width="10" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-186" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="80" y="1110" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-187" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;Locked Arena fight with 5 waves&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="130" y="1150" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-188" value="Key for boss chamber" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=7;" parent="1" vertex="1">
+          <mxGeometry x="125" y="1230" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-189" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" target="7Zz0IsqLsQLxBQmAUS1k-186" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="40" y="1200" as="sourcePoint" />
+            <mxPoint x="340" y="1080" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-190" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;Checkpoint&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry y="1190" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-191" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="130" y="1052.5" width="50" height="37.5" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-192" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="40" y="1053.75" width="50" height="37.5" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-194" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;Large Enemy&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="125" y="1053.75" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7Zz0IsqLsQLxBQmAUS1k-195" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;Large Enemy&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="35" y="1055" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hBqvD2nuHsUR1XXIXWJy-1" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="870" y="1070" as="sourcePoint" />
+            <mxPoint x="870" y="1050" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hBqvD2nuHsUR1XXIXWJy-2" value="&lt;font style=&quot;font-size: 4px;&quot;&gt;12 Tilemap Pixels&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="870" y="1040" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hBqvD2nuHsUR1XXIXWJy-3" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="740" y="1100" as="sourcePoint" />
+            <mxPoint x="739.9988888888887" y="1037.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hBqvD2nuHsUR1XXIXWJy-4" value="&lt;font style=&quot;font-size: 5px;&quot;&gt;Locked Gate&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="727.5" y="1080" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hBqvD2nuHsUR1XXIXWJy-5" value="" style="endArrow=classic;html=1;rounded=0;entryX=-0.032;entryY=0.203;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="7Zz0IsqLsQLxBQmAUS1k-70">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="750" y="1120" as="sourcePoint" />
+            <mxPoint x="780" y="1010" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hBqvD2nuHsUR1XXIXWJy-6" value="&lt;font style=&quot;font-size: 6px;&quot;&gt;Lever&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="730" y="1110" width="60" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
